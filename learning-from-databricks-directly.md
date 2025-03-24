@@ -49,4 +49,7 @@ Data cleansing v imp
 
 <img width="763" alt="image" src="https://github.com/user-attachments/assets/ce8f3476-92a8-42f2-ab0e-5e8ae76d149d" />
 
+<img width="797" alt="image" src="https://github.com/user-attachments/assets/3c6e7729-dfa9-4388-9a0e-27d22ed8c2f5" />
+
+<img width="479" alt="image" src="https://github.com/user-attachments/assets/9fb3bfd2-f23f-42c5-ba32-8600add713d6" />
 
