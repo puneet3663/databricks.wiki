@@ -1,0 +1,15 @@
+<img width="738" alt="image" src="https://github.com/user-attachments/assets/e961c32c-e15d-4ac6-9327-841a72548322" />
+
+Syntax to create liquid table:-
+
+<img width="440" alt="image" src="https://github.com/user-attachments/assets/abe0e7bc-a178-48c7-9481-9bb88504717f" />
+
+<img width="481" alt="image" src="https://github.com/user-attachments/assets/745fe05f-51e5-4986-830f-8a81fb6ab8e8" />
+
+<img width="652" alt="image" src="https://github.com/user-attachments/assets/ff996bb5-9d0c-45ac-b93f-9e2d5f0d0aec" />
+
+<img width="737" alt="image" src="https://github.com/user-attachments/assets/17e83e93-df87-40f7-a7e3-2d8a567ac9c2" />
+
+<img width="730" alt="image" src="https://github.com/user-attachments/assets/3440a37a-e701-44b6-9cac-065b89f6d924" />
+
+<img width="620" alt="image" src="https://github.com/user-attachments/assets/d649a5ff-4e92-4386-b949-37be4411e342" />
