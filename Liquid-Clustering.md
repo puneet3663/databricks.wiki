@@ -1,3 +1,8 @@
+
+<img width="467" alt="image" src="https://github.com/user-attachments/assets/d842de03-e07a-402d-a66b-e6a4a59a8592" />
+
+<img width="481" alt="image" src="https://github.com/user-attachments/assets/0185d540-babe-4702-9028-663d26891ab3" />
+
 <img width="738" alt="image" src="https://github.com/user-attachments/assets/e961c32c-e15d-4ac6-9327-841a72548322" />
 
 Syntax to create liquid table:-
