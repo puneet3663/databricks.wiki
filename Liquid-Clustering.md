@@ -13,3 +13,5 @@ Syntax to create liquid table:-
 <img width="730" alt="image" src="https://github.com/user-attachments/assets/3440a37a-e701-44b6-9cac-065b89f6d924" />
 
 <img width="620" alt="image" src="https://github.com/user-attachments/assets/d649a5ff-4e92-4386-b949-37be4411e342" />
+
+<img width="735" alt="image" src="https://github.com/user-attachments/assets/8555055d-e9c8-40ca-84a4-d38f45255c71" />
