@@ -5,6 +5,8 @@
 
 <img width="738" alt="image" src="https://github.com/user-attachments/assets/e961c32c-e15d-4ac6-9327-841a72548322" />
 
+<img width="505" alt="image" src="https://github.com/user-attachments/assets/018198de-a16f-43e6-a93e-6dc0398d79bd" />
+
 Syntax to create liquid table:-
 
 <img width="440" alt="image" src="https://github.com/user-attachments/assets/abe0e7bc-a178-48c7-9481-9bb88504717f" />
