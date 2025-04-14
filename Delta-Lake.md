@@ -2,6 +2,7 @@
 
 <img width="338" alt="image" src="https://github.com/user-attachments/assets/50727c22-d158-47c8-b402-aca2bf9cf35b" />
 
+_**It also supports schema evolution, time travel, and data versioning.**_
 
 Delta Lake is the default format for all operations on Databricks
 
