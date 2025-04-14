@@ -2,6 +2,23 @@
 
 <img width="338" alt="image" src="https://github.com/user-attachments/assets/50727c22-d158-47c8-b402-aca2bf9cf35b" />
 
+<img width="487" alt="image" src="https://github.com/user-attachments/assets/7b296206-3dd3-45ba-9856-033c2ac67c20" />
+
+<img width="470" alt="image" src="https://github.com/user-attachments/assets/1db2d4f0-8b97-4a87-907b-8819f8743ad9" />
+
+<img width="504" alt="image" src="https://github.com/user-attachments/assets/e15be4f1-582b-46b0-a097-f258b9fa8aa6" />
+
+<img width="561" alt="image" src="https://github.com/user-attachments/assets/d04cd83d-e7c1-4834-84b7-5e32b6848d77" />
+
+<img width="519" alt="image" src="https://github.com/user-attachments/assets/075e97ed-a1be-46ec-a17f-619776499902" />
+
+<img width="461" alt="image" src="https://github.com/user-attachments/assets/cb73f3af-faa1-48fe-beee-d27a219eb22e" />
+
+<img width="413" alt="image" src="https://github.com/user-attachments/assets/fb50eb9b-14c7-4cdc-b40f-8f06efcbebb2" />
+
+<img width="515" alt="image" src="https://github.com/user-attachments/assets/d58ed60f-25c7-4f7c-8556-677bd660feec" />
+
+
 _**It also supports schema evolution, time travel, and data versioning.**_
 
 Delta Lake is the default format for all operations on Databricks
