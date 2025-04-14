@@ -1,5 +1,8 @@
 [main link](https://docs.databricks.com/aws/en/delta)
 
+<img width="338" alt="image" src="https://github.com/user-attachments/assets/50727c22-d158-47c8-b402-aca2bf9cf35b" />
+
+
 Delta Lake is the default format for all operations on Databricks
 
 all tables on Databricks are Delta tables
