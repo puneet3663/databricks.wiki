@@ -22,3 +22,12 @@ Syntax to create liquid table:-
 <img width="620" alt="image" src="https://github.com/user-attachments/assets/d649a5ff-4e92-4386-b949-37be4411e342" />
 
 <img width="735" alt="image" src="https://github.com/user-attachments/assets/8555055d-e9c8-40ca-84a4-d38f45255c71" />
+
+<img width="464" alt="image" src="https://github.com/user-attachments/assets/bcc35bce-4880-4351-bdf9-be58ec6f4c8d" />
+
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/8778f86d-2ee9-4e33-8952-586a4119c505" />
+
+<img width="526" alt="image" src="https://github.com/user-attachments/assets/6ea5c5d4-d415-4ab0-9ccf-ff9075cd01ec" />
+
+<img width="490" alt="image" src="https://github.com/user-attachments/assets/b146532b-6bac-4359-b340-76bbe82b93dd" />
+
