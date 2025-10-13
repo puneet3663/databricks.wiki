@@ -31,3 +31,9 @@ Example: To optimize a Delta table and apply Z-Ordering by a column:
 
 OPTIMIZE sales_table ZORDER BY (customer_id) 
 OPTIMIZE improves query performance by reducing file count, improving data locality, enabling better data skipping, and helping analytical queries run faster on Delta Lake tables in Databricks.
+
+<img width="569" height="236" alt="image" src="https://github.com/user-attachments/assets/4ec0629c-974c-4c1c-b686-6529be928cd2" />
+
+
+Therefore, it is best to rely on auto-compaction for continuous, small write optimization but run OPTIMIZE manually or on a schedule for comprehensive file compaction, especially for large tables, and to leverage advanced optimizations like Z-Ordering
+
