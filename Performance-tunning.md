@@ -37,3 +37,4 @@ OPTIMIZE improves query performance by reducing file count, improving data local
 
 Therefore, it is best to rely on auto-compaction for continuous, small write optimization but run OPTIMIZE manually or on a schedule for comprehensive file compaction, especially for large tables, and to leverage advanced optimizations like Z-Ordering
 
+<img width="550" height="275" alt="image" src="https://github.com/user-attachments/assets/5e0c410c-c65c-4c88-9a5b-127bf2ff291f" />
