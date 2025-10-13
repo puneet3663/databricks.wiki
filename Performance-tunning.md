@@ -24,11 +24,10 @@ Key aspects of the OPTIMIZE command in Databricks are:
 
 The syntax for OPTIMIZE is:
 
-text
-OPTIMIZE table_name [FULL] [WHERE predicate]
-[ZORDER BY (col1, col2, ...)]
+OPTIMIZE table_name [FULL] [WHERE predicate] \n
+[ZORDER BY (col1, col2, ...)] \n
 Example: To optimize a Delta table and apply Z-Ordering by a column:
 
-text
-OPTIMIZE sales_table ZORDER BY (customer_id)
+
+OPTIMIZE sales_table ZORDER BY (customer_id) \n
 OPTIMIZE improves query performance by reducing file count, improving data locality, enabling better data skipping, and helping analytical queries run faster on Delta Lake tables in Databricks.
