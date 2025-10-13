@@ -7,15 +7,14 @@
 
 ![image](https://github.com/user-attachments/assets/e63bd02d-4386-408d-aaf4-82f5b0007e1e)
 
-![image](https://github.com/user-attachments/assets/ce5845b3-cebf-4a1c-8b01-bd8e4d368211)
-
-![image](https://github.com/user-attachments/assets/9cfefb87-2587-49cf-a79a-d4cd3d532a70)
-
 A watermark in Spark Structured Streaming is a mechanism to handle late-arriving data by defining a threshold for how long Spark waits for late events during windowed aggregations or stateful streaming operations. By specifying a watermark using .withWatermark("event_time_column", "delay"), Spark tracks the maximum event time seen and will only wait for data up to the specified delay after the event time before finalizing results and freeing memory.
 
 For example, if a watermark of 10 minutes is set, Spark will wait for late data up to 10 minutes after the window ends before considering the window complete. This ensures more accurate results when data can arrive late, but also prevents unbounded memory growth by allowing old state to be discarded
 
 
+![image](https://github.com/user-attachments/assets/ce5845b3-cebf-4a1c-8b01-bd8e4d368211)
+
+![image](https://github.com/user-attachments/assets/9cfefb87-2587-49cf-a79a-d4cd3d532a70)
 
 ![image](https://github.com/user-attachments/assets/7dd01c5e-0936-4478-b79d-1870e0bb7ade)
 
