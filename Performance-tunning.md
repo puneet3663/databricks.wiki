@@ -10,17 +10,17 @@ In Databricks, the OPTIMIZE command is used to improve the layout of data files 
 
 Key aspects of the OPTIMIZE command in Databricks are:
 
-It performs bin-packing optimization to create evenly balanced data files with respect to their size on disk, which can reduce the number of files and improve data skipping efficiency. This bin-packing is idempotent, meaning running OPTIMIZE multiple times on unchanged data has no additional effect.
+1. It performs bin-packing optimization to create evenly balanced data files with respect to their size on disk, which can reduce the number of files and improve data skipping efficiency. This bin-packing is idempotent, meaning running OPTIMIZE multiple times on unchanged data has no additional effect.
 
-Z-Ordering can be applied optionally within OPTIMIZE by specifying columns. This sorts and clusters data based on those columns, improving query speed by co-locating similar values and enhancing data skipping. **Z-Ordering is incremental and non-idempotent**.
+2. Z-Ordering can be applied optionally within OPTIMIZE by specifying columns. This sorts and clusters data based on those columns, improving query speed by co-locating similar values and enhancing data skipping. **Z-Ordering is incremental and non-idempotent**.
 
-OPTIMIZE can be run on the entire table or a subset of data by using a WHERE predicate to optimize specific partitions.
+3. OPTIMIZE can be run on the entire table or a subset of data by using a WHERE predicate to optimize specific partitions.
 
-It does not change the data content but improves file layout, so query results remain consistent before and after optimization.
+4. It does not change the data content but improves file layout, so query results remain consistent before and after optimization.
 
-The maximum output file size can be controlled via configurations (default is 1 GB).
+5. The maximum output file size can be controlled via configurations (default is 1 GB).
 
-Auto compaction can be enabled to automatically run OPTIMIZE after writes to keep files optimally sized.
+6. Auto compaction can be enabled to automatically run OPTIMIZE after writes to keep files optimally sized.
 
 The syntax for OPTIMIZE is:
 
